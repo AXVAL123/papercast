@@ -1,0 +1,3102 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ will resume as soon as you reopen the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wird fortgesetzt, sobald du die App öffnest."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ will resume as soon as you reopen the app."
+          }
+        }
+      }
+    },
+    "%lld / %lld sections" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld Abschnitte"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld / %2$lld sections"
+          }
+        }
+      }
+    },
+    "%lld p" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld S."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld p"
+          }
+        }
+      }
+    },
+    "%lld pages • %@" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld Seite • %2$@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld Seiten • %2$@"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld page • %2$@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$lld pages • %2$@"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld sections" : {
+      "localizations" : {
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Abschnitt"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld Abschnitte"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld section"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld sections"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld/%lld (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld/%2$lld (%3$@)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld/%2$lld (%3$@)"
+          }
+        }
+      }
+    },
+    "1. Controller (Art. 13 GDPR)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Verantwortlicher (Art. 13 DSGVO)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Controller (Art. 13 GDPR)"
+          }
+        }
+      }
+    },
+    "1. Scope of the App" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Geltungsbereich der App"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Scope of the App"
+          }
+        }
+      }
+    },
+    "100% On-Device Processing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100 % lokale Verarbeitung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "100% On-Device Processing"
+          }
+        }
+      }
+    },
+    "15 minutes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15 Minuten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15 minutes"
+          }
+        }
+      }
+    },
+    "15m" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15 Min."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15m"
+          }
+        }
+      }
+    },
+    "2. 100% On-Device Processing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. 100 % lokale Verarbeitung auf dem Gerät"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. 100% On-Device Processing"
+          }
+        }
+      }
+    },
+    "2. Copyright & User Responsibility" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Urheberrecht & Verantwortung der Nutzer"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2. Copyright & User Responsibility"
+          }
+        }
+      }
+    },
+    "3. AI Speech Synthesis Notice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Hinweis zur KI-Sprachausgabe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. AI Speech Synthesis Notice"
+          }
+        }
+      }
+    },
+    "3. Local Data Storage" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Lokale Datenspeicherung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3. Local Data Storage"
+          }
+        }
+      }
+    },
+    "30 minutes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 Minuten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 minutes"
+          }
+        }
+      }
+    },
+    "30m" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 Min."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30m"
+          }
+        }
+      }
+    },
+    "4. Liability (§ 309 No. 7 BGB)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Haftung (§ 309 Nr. 7 BGB)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Liability (§ 309 No. 7 BGB)"
+          }
+        }
+      }
+    },
+    "4. Local Notifications" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Lokale Benachrichtigungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4. Local Notifications"
+          }
+        }
+      }
+    },
+    "5. App Store Distribution & Apple Diagnostics" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5. App-Store-Vertrieb & Apple-Diagnosedaten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5. App Store Distribution & Apple Diagnostics"
+          }
+        }
+      }
+    },
+    "5. Non-Commercial Model Usage" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5. Nicht-kommerzielle Modellnutzung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "5. Non-Commercial Model Usage"
+          }
+        }
+      }
+    },
+    "6. Governing Law" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6. Anwendbares Recht"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6. Governing Law"
+          }
+        }
+      }
+    },
+    "6. Your Rights (Art. 15–21 GDPR)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6. Deine Rechte (Art. 15–21 DSGVO)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "6. Your Rights (Art. 15–21 GDPR)"
+          }
+        }
+      }
+    },
+    "65197 Wiesbaden, Germany" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "65197 Wiesbaden, Deutschland"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "65197 Wiesbaden, Germany"
+          }
+        }
+      }
+    },
+    "7. Right to Lodge a Complaint (Art. 77 GDPR)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7. Beschwerderecht (Art. 77 DSGVO)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7. Right to Lodge a Complaint (Art. 77 GDPR)"
+          }
+        }
+      }
+    },
+    "All PDF parsing, Phonon neural speech synthesis, and episode audio storage run offline on this iPhone with zero cloud APIs." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die gesamte PDF-Analyse, die neuronale Phonon-Sprachsynthese und die Speicherung der Audio-Episoden laufen vollständig offline auf diesem iPhone ohne Cloud-APIs."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All PDF parsing, Phonon neural speech synthesis, and episode audio storage run offline on this iPhone with zero cloud APIs."
+          }
+        }
+      }
+    },
+    "All PDF text extraction, Phonon Core ML neural speech synthesis, playback timing calculations, and audio storage take place exclusively inside the local iOS app sandbox on your iPhone. No PDFs, extracted text, generated audio, or usage data are transmitted to external servers. There is no cloud TTS, no analytics, no tracking, and no third-party advertising SDK." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die gesamte PDF-Textextraktion, die neuronale Phonon-Core-ML-Sprachsynthese, die Berechnung der Wiedergabezeiten und die Audiospeicherung finden ausschließlich lokal in der iOS-App-Sandbox auf deinem iPhone statt. Es werden keine PDFs, extrahierten Texte, erzeugten Audiodaten oder Nutzungsdaten an externe Server übertragen. Es gibt kein Cloud-TTS, keine Analyse-Tools, kein Tracking und keine Werbe-SDKs von Drittanbietern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All PDF text extraction, Phonon Core ML neural speech synthesis, playback timing calculations, and audio storage take place exclusively inside the local iOS app sandbox on your iPhone. No PDFs, extracted text, generated audio, or usage data are transmitted to external servers. There is no cloud TTS, no analytics, no tracking, and no third-party advertising SDK."
+          }
+        }
+      }
+    },
+    "All generated audio episodes will be deleted. Your imported PDFs will be kept so you can re-render them anytime." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle generierten Audio-Episoden werden gelöscht. Deine importierten PDFs bleiben erhalten, sodass du sie jederzeit neu rendern kannst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All generated audio episodes will be deleted. Your imported PDFs will be kept so you can re-render them anytime."
+          }
+        }
+      }
+    },
+    "Allow Notifications" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benachrichtigungen erlauben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow Notifications"
+          }
+        }
+      }
+    },
+    "Allowed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erlaubt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allowed"
+          }
+        }
+      }
+    },
+    "Analyzing PDF" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF wird analysiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyzing PDF"
+          }
+        }
+      }
+    },
+    "Analyzing PDF…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF wird analysiert…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyzing PDF…"
+          }
+        }
+      }
+    },
+    "App Store Distribution & Support" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App-Store-Vertrieb & Support"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store Distribution & Support"
+          }
+        }
+      }
+    },
+    "App Store distribution takes place via the Apple Developer account of %@. Development, content, and user support are handled by %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Vertrieb über den Apple App Store erfolgt über das Apple-Developer-Konto von %1$@. Entwicklung, Inhalte und Nutzer-Support liegen bei %2$@."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Store distribution takes place via the Apple Developer account of %@. Development, content, and user support are handled by %@."
+          }
+        }
+      }
+    },
+    "Apple System Frameworks" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple-Systemframeworks"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple System Frameworks"
+          }
+        }
+      }
+    },
+    "Approx. %@ remaining" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ca. %@ verbleibend"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Approx. %@ remaining"
+          }
+        }
+      }
+    },
+    "Audio output is generated synthetically on-device by a local AI model (Phonon). Pronunciation, parsing, or omission errors may occur (for example with complex layouts, tables, citations, or abbreviations). The generated audio is not a substitute for verifying the original document in legal, medical, or safety-critical contexts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Audioausgabe wird synthetisch auf dem Gerät durch ein lokales KI-Modell (Phonon) erzeugt. Dabei können Aussprache-, Erkennungs- oder Auslassungsfehler auftreten (z. B. bei komplexen Layouts, Tabellen, Zitaten oder Abkürzungen). Das erzeugte Audio ersetzt in rechtlichen, medizinischen oder sicherheitskritischen Zusammenhängen nicht die Prüfung des Originaldokuments."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio output is generated synthetically on-device by a local AI model (Phonon). Pronunciation, parsing, or omission errors may occur (for example with complex layouts, tables, citations, or abbreviations). The generated audio is not a substitute for verifying the original document in legal, medical, or safety-critical contexts."
+          }
+        }
+      }
+    },
+    "Built using Apple system frameworks: SwiftUI, SwiftData, PDFKit, AVFoundation, AVFAudio, MediaPlayer, CoreML, NaturalLanguage, and UserNotifications." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellt mit Apple-Systemframeworks: SwiftUI, SwiftData, PDFKit, AVFoundation, AVFAudio, MediaPlayer, CoreML, NaturalLanguage und UserNotifications."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Built using Apple system frameworks: SwiftUI, SwiftData, PDFKit, AVFoundation, AVFAudio, MediaPlayer, CoreML, NaturalLanguage, and UserNotifications."
+          }
+        }
+      }
+    },
+    "Bundled multilingual Core ML neural speech synthesis model weights by Gradium AI, licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). You may not use this model for commercial purposes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Integrierte mehrsprachige Core-ML-Modellgewichte zur neuronalen Sprachsynthese von Gradium AI, lizenziert unter Creative Commons Namensnennung – Nicht kommerziell 4.0 International (CC BY-NC 4.0). Die kommerzielle Nutzung dieses Modells ist nicht gestattet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bundled multilingual Core ML neural speech synthesis model weights by Gradium AI, licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). You may not use this model for commercial purposes."
+          }
+        }
+      }
+    },
+    "CC BY-NC 4.0 License Terms" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CC BY-NC 4.0 Lizenzbedingungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CC BY-NC 4.0 License Terms"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Cannot synthesize empty text." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leerer Text kann nicht vorgelesen werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cannot synthesize empty text."
+          }
+        }
+      }
+    },
+    "Clear Audio Cache" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio-Cache leeren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Audio Cache"
+          }
+        }
+      }
+    },
+    "Clear Rendered Audio Cache" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenderten Audio-Cache leeren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Rendered Audio Cache"
+          }
+        }
+      }
+    },
+    "Clear Rendered Audio Cache?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenderten Audio-Cache leeren?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Rendered Audio Cache?"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Competent Supervisory Authority" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuständige Aufsichtsbehörde"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Competent Supervisory Authority"
+          }
+        }
+      }
+    },
+    "Completion alerts work reliably — even on the lock screen." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig-Meldungen funktionieren zuverlässig – auch im Sperrbildschirm."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completion alerts work reliably — even on the lock screen."
+          }
+        }
+      }
+    },
+    "Consumer Dispute Resolution (§ 36 VSBG)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbraucherstreitbeilegung (§ 36 VSBG)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consumer Dispute Resolution (§ 36 VSBG)"
+          }
+        }
+      }
+    },
+    "Contact by Email" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kontakt per E-Mail"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contact by Email"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "Control playback like a podcast on the lock screen, via headphones, with adjustable speed and sleep timer." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steuere die Wiedergabe wie einen Podcast im Sperrbildschirm, über Kopfhörer, mit anpassbarem Tempo und Sleep-Timer."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Control playback like a podcast on the lock screen, via headphones, with adjustable speed and sleep timer."
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Denied" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgelehnt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denied"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fertig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Email:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-Mail:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email:"
+          }
+        }
+      }
+    },
+    "End of page" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenende"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "End of page"
+          }
+        }
+      }
+    },
+    "Failed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlgeschlagen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed"
+          }
+        }
+      }
+    },
+    "Failed to schedule notification: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler beim Planen: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to schedule notification: %@"
+          }
+        }
+      }
+    },
+    "Failed to write synthesized audio: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audiodatei konnte nicht geschrieben werden: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to write synthesized audio: %@"
+          }
+        }
+      }
+    },
+    "Finalizing episode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Episode wird finalisiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizing episode"
+          }
+        }
+      }
+    },
+    "Finalizing episode…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Episode wird finalisiert…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizing episode…"
+          }
+        }
+      }
+    },
+    "Finalizing…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird finalisiert…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizing…"
+          }
+        }
+      }
+    },
+    "Focus Mode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fokusmodus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus Mode"
+          }
+        }
+      }
+    },
+    "Font" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schriftart"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Font"
+          }
+        }
+      }
+    },
+    "Generating audio" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio wird erstellt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating audio"
+          }
+        }
+      }
+    },
+    "Generating audio…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio wird erstellt…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generating audio…"
+          }
+        }
+      }
+    },
+    "Generation paused" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellung pausiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generation paused"
+          }
+        }
+      }
+    },
+    "Get Started" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Los geht's"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get Started"
+          }
+        }
+      }
+    },
+    "Header & Footer Crop" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopf- & Fußzeilen abschneiden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Header & Footer Crop"
+          }
+        }
+      }
+    },
+    "Help" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Help"
+          }
+        }
+      }
+    },
+    "If you grant notification permission, completion and pause alerts are scheduled exclusively on-device using Apple's local UserNotifications framework. No push tokens or notification contents are sent to the developer or external servers." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wenn du Benachrichtigungen erlaubst, werden Fertig- und Pausen-Meldungen ausschließlich lokal auf deinem Gerät über Apples UserNotifications-Framework geplant. Es werden keine Push-Tokens oder Mitteilungsinhalte an den Entwickler oder externe Server gesendet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you grant notification permission, completion and pause alerts are scheduled exclusively on-device using Apple's local UserNotifications framework. No push tokens or notification contents are sent to the developer or external servers."
+          }
+        }
+      }
+    },
+    "Import & Pre-Render" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importieren & Vorrendern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import & Pre-Render"
+          }
+        }
+      }
+    },
+    "Import Error" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importfehler"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import Error"
+          }
+        }
+      }
+    },
+    "Import PDF" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF importieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import PDF"
+          }
+        }
+      }
+    },
+    "Import PDFs from Files or Safari. PaperCast prepares the audio entirely offline and notifies you when it's ready." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere PDFs aus Dateien oder Safari. PaperCast bereitet das Audio einmalig komplett offline vor und benachrichtigt dich, wenn es fertig ist."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import PDFs from Files or Safari. PaperCast prepares the audio entirely offline and notifies you when it's ready."
+          }
+        }
+      }
+    },
+    "Import a PDF document to turn it into an offline, AI-narrated podcast episode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importiere ein PDF-Dokument, um es in eine offline verfügbare, KI-gesprochene Podcast-Episode zu verwandeln."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import a PDF document to turn it into an offline, AI-narrated podcast episode."
+          }
+        }
+      }
+    },
+    "Imported PDFs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importierte PDFs"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported PDFs"
+          }
+        }
+      }
+    },
+    "Jump to Page" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zu Seite springen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jump to Page"
+          }
+        }
+      }
+    },
+    "Larger Text" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Größerer Text"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Larger Text"
+          }
+        }
+      }
+    },
+    "Last updated: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last updated: %@"
+          }
+        }
+      }
+    },
+    "Legal & Privacy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechtliches & Datenschutz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legal & Privacy"
+          }
+        }
+      }
+    },
+    "Legal Notice" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impressum"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legal Notice"
+          }
+        }
+      }
+    },
+    "Library" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliothek"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Library"
+          }
+        }
+      }
+    },
+    "Listen Like a Podcast" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hören wie einen Podcast"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen Like a Podcast"
+          }
+        }
+      }
+    },
+    "Listen to PDFs as your personal podcast – 100% local and private on your iPhone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höre PDFs als persönlichen Podcast – 100 % lokal und privat auf deinem iPhone."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to PDFs as your personal podcast – 100% local and private on your iPhone."
+          }
+        }
+      }
+    },
+    "Live PDF & Text Mode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live-PDF & Text-Modus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Live PDF & Text Mode"
+          }
+        }
+      }
+    },
+    "Loading PDF…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF wird geladen…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading PDF…"
+          }
+        }
+      }
+    },
+    "Loading Transcript" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transkript wird geladen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading Transcript"
+          }
+        }
+      }
+    },
+    "Loading section timestamps…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lade Absatz-Zeitstempel…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading section timestamps…"
+          }
+        }
+      }
+    },
+    "Neural" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neural"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neural"
+          }
+        }
+      }
+    },
+    "No Podcast Episodes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Podcast-Episoden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Podcast Episodes"
+          }
+        }
+      }
+    },
+    "No readable text was found in this PDF. Scanned image-only PDFs are not supported yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In dieser PDF wurde kein lesbarer Text gefunden. Gescannte Bild-PDFs werden noch nicht unterstützt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No readable text was found in this PDF. Scanned image-only PDFs are not supported yet."
+          }
+        }
+      }
+    },
+    "Not asked" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gefragt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not asked"
+          }
+        }
+      }
+    },
+    "Notifications" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benachrichtigungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications"
+          }
+        }
+      }
+    },
+    "Notifications are disabled (%@). Please enable them in iOS Settings." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benachrichtigungen sind deaktiviert (%@). Bitte in den iOS-Einstellungen erlauben."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications are disabled (%@). Please enable them in iOS Settings."
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Off"
+          }
+        }
+      }
+    },
+    "On-device neural text-to-speech runtime by Gradium AI. Source code licensed under MIT OR Apache-2.0." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lokale neuronale Text-to-Speech-Laufzeitumgebung von Gradium AI. Quellcode lizenziert unter MIT ODER Apache-2.0."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On-device neural text-to-speech runtime by Gradium AI. Source code licensed under MIT OR Apache-2.0."
+          }
+        }
+      }
+    },
+    "Online Privacy Policy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online-Datenschutzerklärung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online Privacy Policy"
+          }
+        }
+      }
+    },
+    "Open iOS Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS-Einstellungen öffnen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open iOS Settings"
+          }
+        }
+      }
+    },
+    "Open-Source & Model Licenses" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lizenzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open-Source & Model Licenses"
+          }
+        }
+      }
+    },
+    "PAGE %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SEITE %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PAGE %lld"
+          }
+        }
+      }
+    },
+    "PDF" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF"
+          }
+        }
+      }
+    },
+    "PDF Extraction" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF-Extraktion"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF Extraction"
+          }
+        }
+      }
+    },
+    "PDF Podcast (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF-Podcast (%@)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF Podcast (%@)"
+          }
+        }
+      }
+    },
+    "Page" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seite"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page"
+          }
+        }
+      }
+    },
+    "Page %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seite %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page %lld"
+          }
+        }
+      }
+    },
+    "Page %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seite %1$lld von %2$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Page %lld/%lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seite %1$lld/%2$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "Pages" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seiten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pages"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "Pause Generation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellung pausieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause Generation"
+          }
+        }
+      }
+    },
+    "Paused" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused"
+          }
+        }
+      }
+    },
+    "Paused %lld/%lld (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pausiert %1$lld/%2$lld (%3$@)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused %1$lld/%2$lld (%3$@)"
+          }
+        }
+      }
+    },
+    "Paused in background — resumes when reopened" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Hintergrund pausiert – wird beim Öffnen fortgesetzt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paused in background — resumes when reopened"
+          }
+        }
+      }
+    },
+    "Phonon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon"
+          }
+        }
+      }
+    },
+    "Phonon Model (gradium/phonon-40m-multilingual)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon-Modell (gradium/phonon-40m-multilingual)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon Model (gradium/phonon-40m-multilingual)"
+          }
+        }
+      }
+    },
+    "Phonon Neural (Core ML)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon Neural (Core ML)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon Neural (Core ML)"
+          }
+        }
+      }
+    },
+    "Phonon TTS Runtime (gradium-ai/xn-ptts)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon-TTS-Laufzeit (gradium-ai/xn-ptts)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phonon TTS Runtime (gradium-ai/xn-ptts)"
+          }
+        }
+      }
+    },
+    "Play" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergabe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play"
+          }
+        }
+      }
+    },
+    "Play Episode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Episode abspielen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play Episode"
+          }
+        }
+      }
+    },
+    "Playback speed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiedergabetempo"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback speed"
+          }
+        }
+      }
+    },
+    "Playback starts automatically as soon as the entire episode finishes rendering into a single `.m4a` file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Abspielen startet automatisch, sobald die gesamte Episode als einzelne `.m4a`-Datei fertig gerendert ist."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback starts automatically as soon as the entire episode finishes rendering into a single `.m4a` file."
+          }
+        }
+      }
+    },
+    "Podcast ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podcast fertig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podcast ready"
+          }
+        }
+      }
+    },
+    "Preparing Episode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Episode wird vorbereitet"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing Episode"
+          }
+        }
+      }
+    },
+    "Preparing…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird vorbereitet…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing…"
+          }
+        }
+      }
+    },
+    "Privacy Policy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutzerklärung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy Policy"
+          }
+        }
+      }
+    },
+    "Provider Information (§ 5 DDG)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angaben gemäß § 5 DDG"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provider Information (§ 5 DDG)"
+          }
+        }
+      }
+    },
+    "Provisional" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorläufig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Provisional"
+          }
+        }
+      }
+    },
+    "Queued" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Warteschlange"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Queued"
+          }
+        }
+      }
+    },
+    "Re-render" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu rendern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Re-render"
+          }
+        }
+      }
+    },
+    "Re-render with Current Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit aktuellen Einstellungen neu rendern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Re-render with Current Settings"
+          }
+        }
+      }
+    },
+    "Read along with live PDF highlighting, tap any paragraph to jump, or switch to text mode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lies in der echten PDF mit Live-Markierung mit, springe per Tippen auf jeden Absatz oder wechsle in den Text-Modus."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read along with live PDF highlighting, tap any paragraph to jump, or switch to text mode."
+          }
+        }
+      }
+    },
+    "Reading appearance" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leseansicht"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reading appearance"
+          }
+        }
+      }
+    },
+    "Ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bereit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready"
+          }
+        }
+      }
+    },
+    "Receive local alerts on your iPhone when an episode finishes rendering or pauses in the background." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erhalte lokale Hinweise auf deinem iPhone, wenn eine Episode fertig gerendert ist oder im Hintergrund pausiert wurde."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Receive local alerts on your iPhone when an episode finishes rendering or pauses in the background."
+          }
+        }
+      }
+    },
+    "Rendered Episodes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gerenderte Episoden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rendered Episodes"
+          }
+        }
+      }
+    },
+    "Responsible for Content (§ 18 (2) MStV)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Responsible for Content (§ 18 (2) MStV)"
+          }
+        }
+      }
+    },
+    "Resume" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fortsetzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resume"
+          }
+        }
+      }
+    },
+    "Resume Generation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellung fortsetzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resume Generation"
+          }
+        }
+      }
+    },
+    "Retry Generation" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstellung wiederholen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry Generation"
+          }
+        }
+      }
+    },
+    "Return to Audio" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück zum Audio"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Return to Audio"
+          }
+        }
+      }
+    },
+    "Sans-Serif" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serifenlos"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sans-Serif"
+          }
+        }
+      }
+    },
+    "Section %lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abschnitt %1$lld von %2$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Section %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Send Test Notification" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test-Benachrichtigung senden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Test Notification"
+          }
+        }
+      }
+    },
+    "Sends a test alert in 3 seconds so you can lock your iPhone and verify delivery directly." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sendet eine Testmeldung in 3 Sekunden, damit du das iPhone sperren und die Zustellung direkt prüfen kannst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sends a test alert in 3 seconds so you can lock your iPhone and verify delivery directly."
+          }
+        }
+      }
+    },
+    "Serif (Book)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serife (Buch)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Serif (Book)"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "Show Introduction Again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einführung erneut anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Introduction Again"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "Skip back 15 seconds" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15 Sekunden zurück"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip back 15 seconds"
+          }
+        }
+      }
+    },
+    "Skip forward 15 seconds" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "15 Sekunden vor"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip forward 15 seconds"
+          }
+        }
+      }
+    },
+    "Sleep" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timer"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep"
+          }
+        }
+      }
+    },
+    "Sleep timer" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep-Timer"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sleep timer"
+          }
+        }
+      }
+    },
+    "Smaller Text" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kleinerer Text"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smaller Text"
+          }
+        }
+      }
+    },
+    "Speech synthesis failed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprachsynthese fehlgeschlagen: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech synthesis failed: %@"
+          }
+        }
+      }
+    },
+    "Speech synthesis was cancelled." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Sprachsynthese wurde abgebrochen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech synthesis was cancelled."
+          }
+        }
+      }
+    },
+    "Start Rendering" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rendering starten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start Rendering"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        }
+      }
+    },
+    "Storage" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speicher"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Storage"
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support"
+          }
+        }
+      }
+    },
+    "Temporary" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporär"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temporary"
+          }
+        }
+      }
+    },
+    "Terms of Service" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutzungsbedingungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms of Service"
+          }
+        }
+      }
+    },
+    "Test Notification" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test-Benachrichtigung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test Notification"
+          }
+        }
+      }
+    },
+    "Test notification scheduled in 3 seconds (pending: %lld). You can lock your iPhone now." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test-Benachrichtigung in 3 Sekunden geplant (ausstehend: %lld). Du kannst das iPhone jetzt sperren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test notification scheduled in 3 seconds (pending: %lld). You can lock your iPhone now."
+          }
+        }
+      }
+    },
+    "Text" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        }
+      }
+    },
+    "Text Size (%lld pt)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textgröße (%lld pt)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Size (%lld pt)"
+          }
+        }
+      }
+    },
+    "Text blocks in the top and bottom margin bands of each PDF page are stripped to remove running headers, footers, and page numbers. Changes apply to new imports or when re-rendering an episode." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textblöcke im oberen und unteren Randbereich jeder PDF-Seite werden entfernt, um Kopf-, Fußzeilen und Seitenzahlen auszufiltern. Änderungen gelten für neue Importe oder beim erneuten Rendern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text blocks in the top and bottom margin bands of each PDF page are stripped to remove running headers, footers, and page numbers. Changes apply to new imports or when re-rendering an episode."
+          }
+        }
+      }
+    },
+    "The Phonon neural speech engine is unavailable in this build. Please reinstall the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die neuronale Phonon-Sprachsynthese ist in diesem Build nicht verfügbar. Bitte installiere die App neu."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Phonon neural speech engine is unavailable in this build. Please reinstall the app."
+          }
+        }
+      }
+    },
+    "The app stores imported PDF files (source.pdf), pre-rendered audio episodes (episode.m4a), and timeline metadata (chunks.json) locally in your app's Documents directory. App preferences (such as playback speed, typography, header/footer crop, and onboarding completion) are stored locally in UserDefaults." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App speichert importierte PDF-Dateien (source.pdf), vorgerenderte Audio-Episoden (episode.m4a) und Zeitachsen-Metadaten (chunks.json) lokal im Dokumente-Verzeichnis deiner App. App-Einstellungen (wie Wiedergabegeschwindigkeit, Typografie, Kopf-/Fußzeilen-Beschnitt und der Abschluss des Onboardings) werden lokal in UserDefaults gespeichert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app stores imported PDF files (source.pdf), pre-rendered audio episodes (episode.m4a), and timeline metadata (chunks.json) locally in your app's Documents directory. App preferences (such as playback speed, typography, header/footer crop, and onboarding completion) are stored locally in UserDefaults."
+          }
+        }
+      }
+    },
+    "The bundled neural TTS model (gradium/phonon-40m-multilingual) is licensed for non-commercial use under CC BY-NC 4.0. Commercial redistribution or commercial use of the bundled model weights is not permitted under this license." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das integrierte neuronale TTS-Modell (gradium/phonon-40m-multilingual) ist unter CC BY-NC 4.0 für die nicht-kommerzielle Nutzung lizenziert. Eine kommerzielle Weiterverbreitung oder kommerzielle Nutzung der Modellgewichte ist nach dieser Lizenz nicht zulässig."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The bundled neural TTS model (gradium/phonon-40m-multilingual) is licensed for non-commercial use under CC BY-NC 4.0. Commercial redistribution or commercial use of the bundled model weights is not permitted under this license."
+          }
+        }
+      }
+    },
+    "The provider is liable without limitation under statutory provisions for intent (Vorsatz), gross negligence (grobe Fahrlässigkeit), injury to life, body, or health, fraudulent concealment of defects, expressly assumed guarantees, and mandatory statutory liability under the German Product Liability Act (Produkthaftungsgesetz). In the event of slight negligence (leichte Fahrlässigkeit), liability is limited to the breach of essential contractual obligations (Kardinalpflichten) and to foreseeable, contract-typical damages. Statutory consumer rights remain unaffected." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Anbieter haftet unbeschränkt nach den gesetzlichen Bestimmungen bei Vorsatz, grober Fahrlässigkeit, Verletzung von Leben, Körper oder Gesundheit, arglistigem Verschweigen von Mängeln, ausdrücklich übernommenen Garantien sowie nach zwingender gesetzlicher Haftung gemäß Produkthaftungsgesetz. Bei leichter Fahrlässigkeit ist die Haftung auf die Verletzung wesentlicher Vertragspflichten (Kardinalpflichten) sowie auf den vorhersehbaren, vertragstypischen Schaden beschränkt. Gesetzliche Verbraucherrechte bleiben unberührt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The provider is liable without limitation under statutory provisions for intent (Vorsatz), gross negligence (grobe Fahrlässigkeit), injury to life, body, or health, fraudulent concealment of defects, expressly assumed guarantees, and mandatory statutory liability under the German Product Liability Act (Produkthaftungsgesetz). In the event of slight negligence (leichte Fahrlässigkeit), liability is limited to the breach of essential contractual obligations (Kardinalpflichten) and to foreseeable, contract-typical damages. Statutory consumer rights remain unaffected."
+          }
+        }
+      }
+    },
+    "The required Phonon neural speech model is missing from this build. Please reinstall the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das erforderliche neuronale Phonon-Sprachmodell fehlt in diesem Build. Bitte installiere die App neu."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The required Phonon neural speech model is missing from this build. Please reinstall the app."
+          }
+        }
+      }
+    },
+    "The selected file is not a valid PDF document." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die ausgewählte Datei ist kein gültiges PDF-Dokument."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The selected file is not a valid PDF document."
+          }
+        }
+      }
+    },
+    "These Terms of Service are governed by the laws of the Federal Republic of Germany, excluding the United Nations Convention on Contracts for the International Sale of Goods (CISG). For consumers residing within the European Union, mandatory consumer protection provisions of the country in which they have their habitual residence remain unaffected (Art. 6(2) Rome I Regulation)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Nutzungsbedingungen unterliegen dem Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG). Für Verbraucher mit gewöhnlichem Aufenthalt in der Europäischen Union bleiben die zwingenden Verbraucherschutzvorschriften des Staates ihres gewöhnlichen Aufenthalts unberührt (Art. 6 Abs. 2 Rom-I-Verordnung)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These Terms of Service are governed by the laws of the Federal Republic of Germany, excluding the United Nations Convention on Contracts for the International Sale of Goods (CISG). For consumers residing within the European Union, mandatory consumer protection provisions of the country in which they have their habitual residence remain unaffected (Art. 6(2) Rome I Regulation)."
+          }
+        }
+      }
+    },
+    "These Terms of Service govern the use of %@, a free, non-commercial offline iOS application without in-app purchases or subscriptions that converts locally imported PDF documents into spoken audio episodes directly on your device." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Nutzungsbedingungen regeln die Nutzung von %@, einer kostenlosen, nicht-kommerziellen Offline-iOS-App ohne In-App-Käufe oder Abonnements, die lokal importierte PDF-Dokumente direkt auf deinem Gerät in gesprochene Audio-Episoden umwandelt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These Terms of Service govern the use of %@, a free, non-commercial offline iOS application without in-app purchases or subscriptions that converts locally imported PDF documents into spoken audio episodes directly on your device."
+          }
+        }
+      }
+    },
+    "This app is distributed via the Apple App Store under the Apple Developer account of %@. If you have opted in to share diagnostics in your iOS device settings (Analytics & Improvements), Apple may provide anonymized and aggregated crash reports and usage diagnostics through App Store Connect. Processing takes place solely for app stability and bug fixing pursuant to Art. 6(1)(a) and (f) GDPR." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese App wird über den Apple App Store unter dem Apple-Developer-Konto von %@ vertrieben. Wenn du in deinen iOS-Geräteeinstellungen dem Teilen von Diagnosedaten zugestimmt hast (Analyse & Verbesserungen), stellt Apple gegebenenfalls anonymisierte und aggregierte Absturzberichte sowie Nutzungsdiagnosen über App Store Connect bereit. Die Verarbeitung erfolgt ausschließlich zur App-Stabilität und Fehlerbehebung gemäß Art. 6 Abs. 1 lit. a und f DSGVO."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This app is distributed via the Apple App Store under the Apple Developer account of %@. If you have opted in to share diagnostics in your iOS device settings (Analytics & Improvements), Apple may provide anonymized and aggregated crash reports and usage diagnostics through App Store Connect. Processing takes place solely for app stability and bug fixing pursuant to Art. 6(1)(a) and (f) GDPR."
+          }
+        }
+      }
+    },
+    "Unable to access the selected PDF file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf die ausgewählte PDF-Datei konnte nicht zugegriffen werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to access the selected PDF file."
+          }
+        }
+      }
+    },
+    "Unable to open the PDF document." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das PDF-Dokument konnte nicht geöffnet werden."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unable to open the PDF document."
+          }
+        }
+      }
+    },
+    "Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability, and objection. Because all app data resides exclusively on your device and is never stored on developer servers, you can exercise erasure directly at any time by deleting individual episodes in the app, clearing the audio cache in Settings, or uninstalling the app." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Da sämtliche App-Daten ausschließlich auf deinem Gerät liegen und niemals auf Servern des Entwicklers gespeichert werden, kannst du dein Recht auf Löschung jederzeit direkt ausüben, indem du einzelne Episoden in der App löschst, den Audio-Cache in den Einstellungen leerst oder die App deinstallierst."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Under the GDPR you have the right to access, rectification, erasure, restriction of processing, data portability, and objection. Because all app data resides exclusively on your device and is never stored on developer servers, you can exercise erasure directly at any time by deleting individual episodes in the app, clearing the audio cache in Settings, or uninstalling the app."
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown"
+          }
+        }
+      }
+    },
+    "Untitled Document" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbenanntes Dokument"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untitled Document"
+          }
+        }
+      }
+    },
+    "View mode" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ansichtsmodus"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View mode"
+          }
+        }
+      }
+    },
+    "We are neither obligated nor willing to participate in dispute resolution proceedings before a consumer arbitration board." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wir sind weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We are neither obligated nor willing to participate in dispute resolution proceedings before a consumer arbitration board."
+          }
+        }
+      }
+    },
+    "Welcome to PaperCast" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Willkommen bei PaperCast"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to PaperCast"
+          }
+        }
+      }
+    },
+    "You confirm that you hold the necessary copyrights or usage rights for every PDF document you import (for example your own documents or permitted private copies under § 53 UrhG). You are solely responsible for the lawful use of imported content and generated audio files." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du bestätigst, dass du über die erforderlichen Urheber- oder Nutzungsrechte für jedes importierte PDF-Dokument verfügst (z. B. eigene Dokumente oder zulässige Privatkopien gemäß § 53 UrhG). Du bist allein verantwortlich für die rechtmäßige Nutzung der importierten Inhalte und der erstellten Audiodateien."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You confirm that you hold the necessary copyrights or usage rights for every PDF document you import (for example your own documents or permitted private copies under § 53 UrhG). You are solely responsible for the lawful use of imported content and generated audio files."
+          }
+        }
+      }
+    },
+    "You have the right to lodge a complaint with a competent data protection supervisory authority pursuant to Art. 77 GDPR. The supervisory authority competent for the controller's place of residence in Hesse is:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast gemäß Art. 77 DSGVO das Recht, Beschwerde bei einer zuständigen Datenschutz-Aufsichtsbehörde einzulegen. Die für den Wohnsitz des Verantwortlichen in Hessen zuständige Aufsichtsbehörde ist:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have the right to lodge a complaint with a competent data protection supervisory authority pursuant to Art. 77 GDPR. The supervisory authority competent for the controller's place of residence in Hesse is:"
+          }
+        }
+      }
+    },
+    "gradium-ai/xn-ptts on GitHub" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gradium-ai/xn-ptts auf GitHub"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "gradium-ai/xn-ptts on GitHub"
+          }
+        }
+      }
+    },
+    "“%@” is ready to listen." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ ist bereit zum Anhören."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is ready to listen."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
