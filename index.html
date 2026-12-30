@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaperCast – Offline PDF Audio &amp; Podcast Reader</title>
+    <style>
+        :root {
+            --bg: #090D1A;
+            --card-bg: #111728;
+            --text: #F1F5F9;
+            --text-muted: #94A3B8;
+            --accent: #00D2FF;
+            --accent-gradient: linear-gradient(135deg, #00D2FF 0%, #2A7BFF 100%);
+            --border: #1E293B;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background: radial-gradient(circle at top, #16203D 0%, var(--bg) 100%);
+            padding: 3.5rem 1.5rem 2.5rem;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 {
+            font-size: 2.4rem;
+            margin: 0 0 0.5rem;
+            font-weight: 800;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .subtitle { font-size: 1.1rem; color: var(--text-muted); margin: 0 auto; max-width: 600px; }
+        .lang-switch { margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted); }
+        .lang-switch button {
+            background: none;
+            border: none;
+            color: var(--accent);
+            cursor: pointer;
+            font-size: 0.9rem;
+            padding: 0 0.25rem;
+        }
+        .lang-switch button:hover { text-decoration: underline; }
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem;
+            background: var(--card-bg);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .tab-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            color: var(--text-muted);
+            padding: 0.55rem 1.1rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.05); }
+        .tab-btn.active { color: #FFF; background: var(--accent-gradient); }
+        .container { max-width: 800px; margin: 2rem auto; padding: 0 1.25rem; }
+        .content-section {
+            display: none;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 2.25rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+        .content-section.active { display: block; }
+        h2 { font-size: 1.7rem; color: #FFF; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; margin-top: 0; }
+        h3 { font-size: 1.15rem; color: var(--accent); margin-top: 1.7rem; }
+        p, li { color: #CBD5E1; font-size: 0.98rem; }
+        ul { padding-left: 1.25rem; }
+        li { margin-bottom: 0.5rem; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .footer { text-align: center; padding: 2.5rem 1.5rem; color: var(--text-muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>PaperCast</h1>
+        <div class="subtitle lang-de">Offline PDF-to-Podcast Audio Reader für iOS</div>
+        <div class="subtitle lang-en" style="display:none;">Offline PDF-to-Podcast Audio Reader for iOS</div>
+        <div class="lang-switch">
+            Sprache / Language:
+            <button type="button" onclick="switchLang('de')">Deutsch</button> |
+            <button type="button" onclick="switchLang('en')">English</button>
+        </div>
+    </div>
+
+    <div class="nav-tabs">
+        <button type="button" class="tab-btn active" data-tab="privacy" onclick="showTab('privacy')">Datenschutz / Privacy</button>
+        <button type="button" class="tab-btn" data-tab="terms" onclick="showTab('terms')">Nutzungsbedingungen / Terms</button>
+        <button type="button" class="tab-btn" data-tab="impressum" onclick="showTab('impressum')">Impressum / Legal</button>
+        <button type="button" class="tab-btn" data-tab="support" onclick="showTab('support')">Support</button>
+    </div>
+
+    <div class="container">
+        <!-- DATENSCHUTZ / PRIVACY -->
+        <div id="privacy" class="content-section active">
+            <div class="lang-de">
+                <h2>Datenschutzerklärung</h2>
+                <p><strong>Stand: 30. Dezember 2026</strong></p>
+                <p>PaperCast verarbeitet Daten nach dem Grundsatz „Privacy by Design“ (Art. 25 DSGVO). Die App arbeitet zu 100 % offline direkt auf Ihrem Gerät.</p>
+
+                <h3>1. Verantwortlicher (Art. 13 Abs. 1 lit. a DSGVO)</h3>
+                <p>Jan Christian Swoboda<br>
+                    Rauenthaler Straße 11<br>
+                    65197 Wiesbaden, Deutschland<br>
+                    E-Mail: <a href="mailto:jan_swoboda@hotmail.com">jan_swoboda@hotmail.com</a>
+                </p>
+                <p><em>Hinweis zur Bereitstellung:</em> Die Veröffentlichung im Apple App Store erfolgt über den Apple-Developer-Account von Philipp Storz. Entwicklung, Inhalt, Support und datenschutzrechtliche Verantwortung liegen bei Jan Christian Swoboda.</p>
+
+                <h3>2. Reine On-Device-Verarbeitung (keine Datenübertragung)</h3>
+                <p>PaperCast überträgt keinerlei Inhalte oder Nutzungsdaten an eigene Server oder Drittanbieter. Sämtliche Verarbeitungsschritte finden ausschließlich lokal in der iOS-Sandbox Ihres iPhones statt:</p>
+                <ul>
+                    <li><strong>PDF-Extraktion:</strong> Erfolgt rein lokal auf dem Gerät.</li>
+                    <li><strong>Sprachsynthese (TTS):</strong> Läuft vollständig offline über das eingebettete Core-ML-Modell (<em>phonon-40m-multilingual</em>).</li>
+                    <li><strong>Speicherung:</strong> Importierte PDFs, generierte Audiodateien (<code>.m4a</code>), Zeitstempel (<code>chunks.json</code>) und App-Einstellungen verbleiben im geschützten lokalen Speicher Ihres Geräts.</li>
+                    <li><strong>Kein Tracking, keine Werbung:</strong> Es sind keine Analyse-, Werbe- oder Tracking-SDKs eingebunden.</li>
+                </ul>
+
+                <h3>3. Lokale Mitteilungen</h3>
+                <p>Nach Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sendet PaperCast lokale Benachrichtigungen, sobald eine PDF fertig konvertiert wurde. Es werden keine externen Push-Server eingesetzt.</p>
+
+                <h3>4. Optionale Apple-Diagnosedaten</h3>
+                <p>Sofern Sie in den iOS-Systemeinstellungen (<em>Datenschutz &amp; Sicherheit → Analyse &amp; Verbesserungen</em>) ausdrücklich zugestimmt haben, stellt Apple über App Store Connect (Account Philipp Storz) anonymisierte bzw. aggregierte Absturz- und Diagnosedaten zur Verfügung (Art. 6 Abs. 1 lit. a / f DSGVO, ausschließlich zur Fehlerbehebung und Stabilität).</p>
+
+                <h3>5. Ihre Rechte (Art. 15–21, 77 DSGVO)</h3>
+                <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung sowie Widerspruch. Da alle App-Daten ausschließlich lokal auf Ihrem Gerät liegen, können Sie einzelne Dokumente jederzeit direkt in PaperCast oder sämtliche Daten durch Deinstallation der App löschen. Zudem besteht ein Beschwerderecht bei der zuständigen Aufsichtsbehörde: Der Hessische Beauftragte für Datenschutz und Informationsfreiheit (HBDI), Postfach 3163, 65021 Wiesbaden.</p>
+            </div>
+
+            <div class="lang-en" style="display:none;">
+                <h2>Privacy Policy</h2>
+                <p><strong>Effective: December 30, 2026</strong></p>
+                <p>PaperCast follows the principle of Privacy by Design (Art. 25 GDPR) and operates 100% offline directly on your device.</p>
+
+                <h3>1. Controller (Art. 13(1)(a) GDPR)</h3>
+                <p>Jan Christian Swoboda<br>
+                    Rauenthaler Straße 11<br>
+                    65197 Wiesbaden, Germany<br>
+                    Email: <a href="mailto:jan_swoboda@hotmail.com">jan_swoboda@hotmail.com</a>
+                </p>
+                <p><em>App Store distribution note:</em> Distributed via the Apple Developer account of Philipp Storz. Development, content, support, and data protection responsibility lie with Jan Christian Swoboda.</p>
+
+                <h3>2. Strictly On-Device Processing (No Data Collection)</h3>
+                <p>PaperCast does not transmit documents or personal data to any external server or third party. All processing happens exclusively inside the local iOS sandbox on your iPhone:</p>
+                <ul>
+                    <li><strong>PDF Extraction:</strong> Performed strictly on-device.</li>
+                    <li><strong>Neural Speech Synthesis (TTS):</strong> Runs fully offline using the bundled Core ML model (<em>phonon-40m-multilingual</em>).</li>
+                    <li><strong>Local Storage:</strong> Imported PDFs, generated audio files (<code>.m4a</code>), timing metadata (<code>chunks.json</code>), and preferences remain strictly in your device's local app container.</li>
+                    <li><strong>No Tracking or Ads:</strong> No analytics, advertising, or third-party tracking SDKs are included.</li>
+                </ul>
+
+                <h3>3. Local Notifications</h3>
+                <p>With your consent (Art. 6(1)(a) GDPR), PaperCast schedules local notifications once audio rendering finishes. No remote push servers are used.</p>
+
+                <h3>4. Optional Apple Crash Diagnostics</h3>
+                <p>If you have opted in via your iOS system settings (<em>Privacy &amp; Security → Analytics &amp; Improvements</em>), Apple may provide anonymized/aggregated crash and diagnostics reports in App Store Connect (account of Philipp Storz) under Art. 6(1)(a)/(f) GDPR solely to improve stability and fix bugs.</p>
+
+                <h3>5. Your Rights (Art. 15–21, 77 GDPR)</h3>
+                <p>You have the right to access, rectify, erase, restrict, or object to the processing of personal data. Because all app data stays strictly on your device, you can delete individual documents inside PaperCast or remove all data at any time by uninstalling the app. You also have the right to lodge a complaint with a supervisory authority, including Der Hessische Beauftragte für Datenschutz und Informationsfreiheit (HBDI), Postfach 3163, 65021 Wiesbaden, Germany.</p>
+            </div>
+        </div>
+
+        <!-- NUTZUNGSBEDINGUNGEN / TERMS -->
+        <div id="terms" class="content-section">
+            <div class="lang-de">
+                <h2>Nutzungsbedingungen</h2>
+                <p><strong>Stand: 30. Dezember 2026</strong></p>
+
+                <h3>1. Leistungsbeschreibung</h3>
+                <p>PaperCast ist eine kostenlose, werbefreie und rein lokale iOS-App zur Umwandlung von PDF-Dokumenten in Sprachausgabe. Es gibt kein Nutzerkonto, keine Abonnements und keine In-App-Käufe.</p>
+
+                <h3>2. Urheberrecht &amp; Nutzerverantwortung</h3>
+                <p>Sie dürfen mit PaperCast nur PDF-Dokumente verarbeiten, für die Sie die erforderlichen Rechte besitzen oder deren Verarbeitung gesetzlich erlaubt ist (z. B. eigene Dokumente oder zulässige Privatkopien nach § 53 UrhG).</p>
+
+                <h3>3. Hinweis zu KI-Sprachausgabe</h3>
+                <p>Die Sprachausgabe wird lokal durch ein KI-Modell erzeugt und kann Aussprache-, Erkennungs- oder Auslassungsfehler enthalten. Sie ersetzt in rechtlichen, medizinischen oder sicherheitskritischen Fällen nicht die Prüfung des Originaldokuments.</p>
+
+                <h3>4. Haftung (§ 309 Nr. 7 BGB)</h3>
+                <p>Wir haften unbeschränkt bei Vorsatz, grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, bei arglistigem Verschweigen eines Mangels, im Rahmen einer übernommenen Garantie sowie nach dem Produkthaftungsgesetz. Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten (Kardinalpflichten) ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen.</p>
+
+                <h3>5. Nicht-kommerzielle Nutzung &amp; Anwendbares Recht</h3>
+                <p>Die integrierte Sprachsynthese nutzt das Modell <em>phonon-40m-multilingual</em> (CC BY-NC 4.0); PaperCast ist ausschließlich für die nicht-kommerzielle Nutzung bestimmt. Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG); zwingende Verbraucherschutzvorschriften des Wohnsitzstaates von Verbrauchern innerhalb der EU bleiben unberührt (Art. 6 Abs. 2 Rom-I-VO).</p>
+            </div>
+
+            <div class="lang-en" style="display:none;">
+                <h2>Terms of Service</h2>
+                <p><strong>Effective: December 30, 2026</strong></p>
+
+                <h3>1. Scope</h3>
+                <p>PaperCast is a free, ad-free, 100% offline iOS application for converting PDF documents into spoken audio. There is no user account, no subscription, and no in-app purchase.</p>
+
+                <h3>2. Copyright &amp; User Responsibility</h3>
+                <p>You may only process PDF documents for which you hold the necessary rights or where processing is permitted under applicable statutory exceptions (such as private copies under § 53 German Copyright Act / UrhG).</p>
+
+                <h3>3. AI Speech Notice</h3>
+                <p>Audio is synthetically generated on-device by a local AI model and may contain pronunciation, parsing, or omission errors. It is not a substitute for reviewing the original text in legal, medical, or safety-critical contexts.</p>
+
+                <h3>4. Liability</h3>
+                <p>We are fully liable without limitation for intent, gross negligence, injury to life, body, or health, fraudulent concealment, explicit guarantees, and mandatory liability under the German Product Liability Act (Produkthaftungsgesetz). In cases of slight negligence, liability is limited to breaches of essential contractual obligations (Kardinalpflichten) and to foreseeable, contract-typical damages. Any further liability for slight negligence is excluded.</p>
+
+                <h3>5. Non-Commercial Use &amp; Governing Law</h3>
+                <p>Bundled speech synthesis uses <em>phonon-40m-multilingual</em> (CC BY-NC 4.0); PaperCast is intended strictly for non-commercial use. These terms are governed by the laws of the Federal Republic of Germany excluding the CISG; mandatory consumer protection laws of your EU country of residence remain unaffected (Art. 6(2) Rome I Regulation).</p>
+            </div>
+        </div>
+
+        <!-- IMPRESSUM / LEGAL NOTICE -->
+        <div id="impressum" class="content-section">
+            <div class="lang-de">
+                <h2>Impressum</h2>
+                <p>Angaben gemäß § 5 DDG:</p>
+                <p><strong>Verantwortlich für Entwicklung, Inhalt und Support:</strong><br>
+                    Jan Christian Swoboda<br>
+                    Rauenthaler Straße 11<br>
+                    65197 Wiesbaden<br>
+                    Deutschland
+                </p>
+                <p><strong>Kontakt:</strong><br>
+                    E-Mail: <a href="mailto:jan_swoboda@hotmail.com">jan_swoboda@hotmail.com</a>
+                </p>
+                <p><strong>App-Store-Veröffentlichung:</strong><br>
+                    Die Bereitstellung im Apple App Store erfolgt über den Developer-Account von Philipp Storz.
+                </p>
+                <p><strong>Verbraucherstreitbeilegung (§ 36 VSBG):</strong><br>
+                    Wir sind weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+                </p>
+            </div>
+
+            <div class="lang-en" style="display:none;">
+                <h2>Legal Notice (Impressum)</h2>
+                <p>Information pursuant to § 5 German Digital Services Act (DDG):</p>
+                <p><strong>Responsible for development, content, and support:</strong><br>
+                    Jan Christian Swoboda<br>
+                    Rauenthaler Straße 11<br>
+                    65197 Wiesbaden<br>
+                    Germany
+                </p>
+                <p><strong>Contact:</strong><br>
+                    Email: <a href="mailto:jan_swoboda@hotmail.com">jan_swoboda@hotmail.com</a>
+                </p>
+                <p><strong>App Store Distribution:</strong><br>
+                    Distributed in the Apple App Store via the Apple Developer account of Philipp Storz.
+                </p>
+                <p><strong>Consumer Dispute Resolution (§ 36 VSBG):</strong><br>
+                    We are neither obligated nor willing to participate in dispute resolution proceedings before a consumer arbitration board.
+                </p>
+            </div>
+        </div>
+
+        <!-- SUPPORT & LICENSES -->
+        <div id="support" class="content-section">
+            <div class="lang-de">
+                <h2>Support &amp; Lizenzen</h2>
+                <p>Bei Fragen, Feedback oder Problemen mit einer bestimmten PDF erreichen Sie uns direkt per E-Mail:</p>
+                <p><strong>Support-Kontakt:</strong> <a href="mailto:jan_swoboda@hotmail.com?subject=PaperCast%20Support">jan_swoboda@hotmail.com</a></p>
+
+                <h3>Open-Source- &amp; Modell-Lizenzen</h3>
+                <ul>
+                    <li><strong>TTS-Modell:</strong> <em>gradium/phonon-40m-multilingual</em> &amp; <em>gradium-ai/xn-ptts</em> (© Gradium AI), lizenziert unter <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" target="_blank" rel="noopener">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a>.</li>
+                    <li><strong>System-Frameworks:</strong> Apple PDFKit, Core ML, AVFoundation, SwiftData und UserNotifications.</li>
+                </ul>
+            </div>
+
+            <div class="lang-en" style="display:none;">
+                <h2>Support &amp; Licenses</h2>
+                <p>If you have questions, feedback, or encounter an issue with a specific PDF, please reach out directly:</p>
+                <p><strong>Support Email:</strong> <a href="mailto:jan_swoboda@hotmail.com?subject=PaperCast%20Support">jan_swoboda@hotmail.com</a></p>
+
+                <h3>Open-Source &amp; Model Licenses</h3>
+                <ul>
+                    <li><strong>TTS Model:</strong> <em>gradium/phonon-40m-multilingual</em> &amp; <em>gradium-ai/xn-ptts</em> (© Gradium AI), licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a>.</li>
+                    <li><strong>System Frameworks:</strong> Apple PDFKit, Core ML, AVFoundation, SwiftData, and UserNotifications.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Jan Christian Swoboda &middot; PaperCast
+    </div>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.content-section').forEach(sec => sec.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.tab === tabId);
+            });
+            const target = document.getElementById(tabId);
+            if (target) target.classList.add('active');
+        }
+        function switchLang(lang) {
+            const isDe = lang === 'de';
+            document.documentElement.lang = isDe ? 'de' : 'en';
+            document.querySelectorAll('.lang-de').forEach(el => el.style.display = isDe ? 'block' : 'none');
+            document.querySelectorAll('.lang-en').forEach(el => el.style.display = isDe ? 'none' : 'block');
+        }
+        const initialHash = window.location.hash.replace('#', '');
+        if (['privacy', 'terms', 'impressum', 'support'].includes(initialHash)) {
+            showTab(initialHash);
+        }
+        if (!(navigator.language || '').toLowerCase().startsWith('de')) {
+            switchLang('en');
+        }
+    </script>
+</body>
+</html>
